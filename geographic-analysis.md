@@ -6,7 +6,7 @@
 
 To add an image, put the image file in the repo and link to it with an exclamation mark in front:
 
-```markdown
+```python
 # calculating the difference between objects with and without geography data
 
 
@@ -35,7 +35,7 @@ print(f"Works after Cleaning (File 3): {count3:,}")
 print(f"Difference (File 3 - File 2): {diff2:+,}")
 print(f"Absolute difference: {abs_diff2:,}")
 ```
-
+````markdown
 Full Collection count (File 1): 1,120
 Works with State (File 2): 897
 Difference (File 2 - File 1): -223
@@ -43,6 +43,7 @@ Absolute difference: 223
 Works after Cleaning (File 3): 783
 Difference (File 3 - File 2): -114
 Absolute difference: 114
+````
 
 *Average US Senate polling by state, late October to November 2.*
 
