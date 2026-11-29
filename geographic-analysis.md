@@ -35,7 +35,7 @@ print(f"Works after Cleaning (File 3): {count3:,}")
 print(f"Difference (File 3 - File 2): {diff2:+,}")
 print(f"Absolute difference: {abs_diff2:,}")
 ```
-````markdown
+````HTML
 Full Collection count (File 1): 1,120
 Works with State (File 2): 897
 Difference (File 2 - File 1): -223
@@ -104,7 +104,7 @@ Upon close observation, I noticed the `state` field is being used to hold US sta
 
 **Note:** Entries that likely reference the same place, but are entered differently were treated as separate categories. For example, 'New York' and 'New York State'.
 
-<iframe src="native_american_artworks_map.html" alt="Map of artworks with US states listed in the 'state' field." width="100%" height="500" style="border:none;" allowfullscreen></iframe>
+<img  src="geographic-distribution-of-native-americ.png" alt="Map of artworks with US states listed in the 'state' field." width="100%" height="500" style="border:none;" allowfullscreen></iframe>
 
 **Note:** Entries containing these words and characters listed above have been removed from the dataset.
 
