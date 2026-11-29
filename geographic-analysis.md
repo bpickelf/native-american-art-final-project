@@ -65,11 +65,11 @@ print(df.describe().round(2).to_markdown())
 Upon close observation, I noticed the `state` field is being used to hold US state information and Canadian Territories. It also used extraneous characters such as **ampersands (&), commas (,), periods (.), question marks (?)**. It also contained qualifying words like **'and', 'or', 'possibly', 'probably' and 'maybe'**. Since these words are likely used to convey uncertainty or varying levels of confirmation, they are not included in the dataset below.
 
 
-<img src="state_wordcloud.png" alt="wordcloud of states with the most works listed in the geography field called 'state'" style="width: 100%; height: auto;">
+<img src="state_wordcloud.png" alt="Wordcloud of states and territories with the most works listed in the geography field called 'state'." style="width: 100%; height: auto;">
 
 ![Bar chart of States and Territories with Two or More Artworks](state_bargraph.png)
 
-<iframe src="native_american_artworks_map.html" width="100%" height="500" style="border:none;" allowfullscreen></iframe>
+<iframe src="native_american_artworks_map.html" alt="map of artworks with US states listed in the 'state' field."width="100%" height="500" style="border:none;" allowfullscreen></iframe>
 
 **Note:** Entries containing these words and characters listed above have been removed from the dataset.
 
