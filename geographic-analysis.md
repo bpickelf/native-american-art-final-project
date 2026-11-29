@@ -60,7 +60,7 @@ print(df.describe().round(2).to_markdown())
 
 ### By State
 
-Markdown tables use `|` to separate columns, and a row of dashes under the header row. Add a `:` on the right side of the dashes to right-align a column, which makes numbers easier to compare:
+Upon close observation, I noticed the `state` field is being used to hold US state information and Canadian Territories. It also used extraneous characters such as **ampersands (&), commas (,), periods (.), question marks (?)**. It also contained qualifying words like **'and', 'or', 'possibly', 'probably' and 'maybe'**. Entries co
 
 ```html
 <img src="state_wordcloud.png" alt="wordcloud of states with the most works listed in the geogrpahy field  called 'state'" width="500">
