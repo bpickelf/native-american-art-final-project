@@ -67,4 +67,4 @@ print(df.describe().round(2).to_markdown())
 
 ---
 
-Next: [Code Examples →](embedding-code.md)
+Next: [Geogrpahic Analysis →](geographic-analysis.md)
