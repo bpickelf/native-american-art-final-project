@@ -1,6 +1,6 @@
 # Investigating Native American Art at the Metropolitan Museum of Art
 
-This repository is a template for publishing a Python project as a website using **GitHub Pages**. The page you're reading right now is the site's home page — it's just the `README.md` file from the repo, turned into a web page.
+In recent years, I have become interested in observing the representation of indigenous cultures in museum collections, and how non-western  **[The Met API](https://metmuseum.github.io/)**. The page you're reading right now is the site's home page — it's just the `README.md` file from the repo, turned into a web page.
 
 Everything here is plain Markdown. GitHub pages renders markdown as HTML so it is viewable in the browser.
 
@@ -14,6 +14,8 @@ Before 2023, The Metropolitan Museum of Art seems to not invest the same amount 
 Are the gaps in geographic origins as wide as the article portrays it, or has the Met managed to close the gaps in two years? What information is readily present in the Met API and what is not? If information is present, is it presented in a easily understandable format?
 
 ## Scope of the Project
+
+In this project, I will use Python tools to analyze the Native American artwork information in the Met API. The majority of the analisis will focus on the geographic information provided in the API. For the scope of this project I will focus on only the artworks made in, originated from, or attributed to North America. 
 
 - GitHub Pages runs a tool called [Jekyll](https://jekyllrb.com/) on your repo automatically every time you push. It converts each `.md` file into an `.html` page.
 - **`README.md` is the home page.** If there's no `index.md` in the repo, GitHub Pages uses `README.md` as the landing page.
