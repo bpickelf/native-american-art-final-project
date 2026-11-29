@@ -63,15 +63,10 @@ print(df.describe().round(2).to_markdown())
 Markdown tables use `|` to separate columns, and a row of dashes under the header row. Add a `:` on the right side of the dashes to right-align a column, which makes numbers easier to compare:
 
 ```html
-<img src="state_wordcloud.png" alt="wordcloud of states with the most works with 'women' in the title" width="500">
+<img src="state_wordcloud.png" alt="wordcloud of states with the most works listed in the geogrpahy field  called 'state'" width="500">
 ```
-**Tip:** You don't have to type tables by hand. pandas can write a Markdown table for you. Run this in your notebook and paste the result into your page:
+**Note:** This wordcloud includes 
 
-```python
-print(df.describe().round(2).to_markdown())
-```
-
-(`to_markdown()` needs the `tabulate` package: `conda install tabulate`.)
 
 ---
 
