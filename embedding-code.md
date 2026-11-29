@@ -137,4 +137,4 @@ Because of the `if` check, the same notebook still works in regular Jupyter on y
 
 ---
 
-Previous: [← About the Project](about.md)
+Previous: [← Geographic Analysis](geographic-analysis.md)
