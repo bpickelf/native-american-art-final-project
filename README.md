@@ -1,20 +1,19 @@
-# Python Project Template
+# Investigating Native American Art at the Metropolitan Museum of Art
 
 This repository is a template for publishing a Python project as a website using **GitHub Pages**. The page you're reading right now is the site's home page — it's just the `README.md` file from the repo, turned into a web page.
 
 Everything here is plain Markdown. GitHub pages renders markdown as HTML so it is viewable in the browser.
 
-## Pages in This Site EDIT 2
+## Why Have I chosen This Topic?
 
-This home page links to two other Markdown files in the repo. Click them to see linking in action:
+Before 2023, The Metropolitan Museum of Art seems to not invest the same amount of resources towards collections in the museum containing Native American Art. Since then, it has hired two new positions:
 
-- [Markdown examples](about.md) — an example page with embedded tables and images
-- [Code examples](embedding-code.md) — an example page with code examples (both as static markdown and as interactive [pyodide](https://pyodide.org/en/stable/) snippets)
-- [A JupyterLite notebook](notebook/notebooks/index.html?path=week10.ipynb) hosted on your GitHub pages site, which can run in the browser without your viewers needing to have Jupyter Lab/Anaconda etc installed
+- [The Met Touted Her as Its First Native American Curator. Amid Criticism, She Quietly Left.](https://www.artnews.com/art-news/news/patricia-marroquin-norby-met-museum-curator-departure-1234779468/) — The Associate Curator of Native American Art position has been vacant since 2025. Other research and community partner roles related to ingigenous artwork stewardship at large are filled, such as NAGPRA Coordinator & Community Liaison, Research Associate of the American Wing and Head of Provenance Research. 
+- [Is the Metropolitan Museum of Art Displaying Objects That Belong to Native American Tribes?](https://www.propublica.org/article/the-met-museum-native-american-collections) — The article highlights gaps in provenance and slow progress in its research and outreach to tribes. This article was written in 2023, and the museum hired its first NAGPRA Coordinator & Community Liaison and first Head of Provenance Research in 2024. 
 
-Each of those pages links back here and to each other. You can open them on GitHub.com *and* on the published site — the same links work in both places.
+Are the gaps in geographic origins as wide as the article portrays it, or has the Met managed to close the gaps in two years? What information is readily present in the Met API and what is not? If information is present, is it presented in a easily understandable format?
 
-## How It Works
+## Scope of the Project
 
 - GitHub Pages runs a tool called [Jekyll](https://jekyllrb.com/) on your repo automatically every time you push. It converts each `.md` file into an `.html` page.
 - **`README.md` is the home page.** If there's no `index.md` in the repo, GitHub Pages uses `README.md` as the landing page.
