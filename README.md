@@ -1,8 +1,8 @@
 # Investigating Native American Art at the Metropolitan Museum of Art
 
-In recent years, I have become interested in observing the representation of indigenous cultures in museum collections, and how non-western  **[The Met API](https://metmuseum.github.io/)**. The page you're reading right now is the site's home page — it's just the `README.md` file from the repo, turned into a web page.
+In recent years, I have become interested in observing the representation of indigenous cultures in museum collections, and how non-western cultures are often underrepresented in the data because of cataloguing standards that often favor western traditions. For this project, I wanted to observe what I could find in the **[The Met API](https://metmuseum.github.io/)** as it related to their Native American Art collections. 
 
-Everything here is plain Markdown. GitHub pages renders markdown as HTML so it is viewable in the browser.
+
 
 ## Why Have I chosen This Topic?
 
@@ -15,9 +15,9 @@ Are the gaps in geographic origins as wide as the article portrays it, or has th
 
 ## Scope of the Project
 
-In this project, I will use Python tools to analyze the Native American artwork information in the Met API. The majority of the analisis will focus on the geographic information provided in the API. For the scope of this project I will focus on only the artworks made in, originated from, or attributed to North America. 
+In this project, I will use Python tools to analyze the indigenous artwork information in the Met API. The majority of the analisis will focus on the geographic information provided in the API. For the scope of this project I will focus on only the artworks made in, originated from, or attributed to North America. 
 
-- GitHub Pages runs a tool called [Jekyll](https://jekyllrb.com/) on your repo automatically every time you push. It converts each `.md` file into an `.html` page.
+- The emphisis of this project will be placed on [federally recognized Native American tribes the United States](https://en.wikipedia.org/wiki/List_of_federally_recognized_tribes_in_the_contiguous_United_States). 
 - **`README.md` is the home page.** If there's no `index.md` in the repo, GitHub Pages uses `README.md` as the landing page.
 - **Linking between pages is just a normal Markdown link.** Write `[About the Project](about.md)` and GitHub Pages rewrites it to `about.html` when it builds the site. Because the link points to the `.md` file, it also works when browsing the repo on GitHub.com.
 - **No front matter required.** You don't need the `---` block some Jekyll tutorials show at the top of each file. Each page's first `# Heading` is used as its title.
