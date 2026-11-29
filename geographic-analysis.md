@@ -7,10 +7,42 @@
 To add an image, put the image file in the repo and link to it with an exclamation mark in front:
 
 ```markdown
-![Bar chart of average US Senate polling by state](average-senate-polling-late-october-nov.png)
+# calculating the difference between objects with and without geography data
+
+
+import pandas as pd
+
+# Load both CSV files
+df1 = pd.read_csv('artworks_combined_3.csv')
+df2 = pd.read_csv('artworks_combined_3_with_state.csv')
+df3 = pd.read_csv('artworks_combined_3_with_state_cleaned_coordinates.csv')
+# Get row counts
+count1 = len(df1) # before cleaning
+count2 = len(df2) # with state cleaning
+count3 = len(df3) # after cleaning
+
+# Calculate differences
+diff1 = count2 - count1 # how many works don't have state level info
+diff2 = count3 - count2          # How many works are uncertain
+abs_diff1 = abs(count2 - count1) # Always positive
+abs_diff2 = abs(count3 - count2) # Always positive
+
+print(f"Full Collection count (File 1): {count1:,}")
+print(f"Works with State (File 2): {count2:,}")
+print(f"Difference (File 2 - File 1): {diff1:+,}")
+print(f"Absolute difference: {abs_diff1:,}")
+print(f"Works after Cleaning (File 3): {count3:,}")
+print(f"Difference (File 3 - File 2): {diff2:+,}")
+print(f"Absolute difference: {abs_diff2:,}")
 ```
 
-![Bar chart of average US Senate polling by state, split into Democrat, other/undecided, and Republican voter intention](average-senate-polling-late-october-nov.png)
+Full Collection count (File 1): 1,120
+Works with State (File 2): 897
+Difference (File 2 - File 1): -223
+Absolute difference: 223
+Works after Cleaning (File 3): 783
+Difference (File 3 - File 2): -114
+Absolute difference: 114
 
 *Average US Senate polling by state, late October to November 2.*
 
