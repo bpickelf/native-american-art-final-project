@@ -1,10 +1,10 @@
-# Markdown examples
+# About the Collection
 
 [← Back to home](README.md)
 
-### Images
+### Curatorial Departments
 
-To add an image, put the image file in the repo and link to it with an exclamation mark in front:
+Native American artworks at the Met span a large diversity of geographic locations, time periods, mediums, tribes, and individuals. The Native American holdings are spread across the museum into different curatorial departments, and do not stand alone in one area. They can be found in the Michael C. Rockefeller Wing, 
 
 ```markdown
 ![Bar chart of average US Senate polling by state](average-senate-polling-late-october-nov.png)
@@ -26,7 +26,7 @@ Markdown images always fill the width of the page. To choose a size, use an HTML
 
 *Artists with the most works with "women" in the title.*
 
-### Tables
+### Materials
 
 Markdown tables use `|` to separate columns, and a row of dashes under the header row. Add a `:` on the right side of the dashes to right-align a column, which makes numbers easier to compare:
 
@@ -57,6 +57,12 @@ print(df.describe().round(2).to_markdown())
 ```
 
 (`to_markdown()` needs the `tabulate` package: `conda install tabulate`.)
+
+### Timeline
+
+### Artists Featured
+
+### Highlights of the Collection
 
 
 ---
