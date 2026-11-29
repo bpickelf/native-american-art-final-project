@@ -69,7 +69,9 @@ Upon close observation, I noticed the `state` field is being used to hold US sta
 
 ![Bar chart of States and Territories with Two or More Artworks](state_bargraph.png)
 
-<iframe src="native_american_artworks_map.html" alt="map of artworks with US states listed in the 'state' field."width="100%" height="500" style="border:none;" allowfullscreen></iframe>
+**Note:** Entries that likely reference the same place, but are entered differently were treated as separate categories. For example, 'New York' and 'New York State'.
+
+<iframe src="native_american_artworks_map.html" alt="Map of artworks with US states listed in the 'state' field." width="100%" height="500" style="border:none;" allowfullscreen></iframe>
 
 **Note:** Entries containing these words and characters listed above have been removed from the dataset.
 
