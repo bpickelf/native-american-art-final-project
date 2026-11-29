@@ -18,9 +18,9 @@ This tells us that there are many departments responsible for the stewardship of
 
 ### Classifications
 
-The collection has a vast diversity of material and object type, resulting in ## different classifications of artworks. Upon closer inspection, there are some very granular classification entries that are tec
-![Artworks in each Classification](artworks_table.png)
+The collection has a vast diversity of material and object type, resulting in ## different classifications of artworks. Upon closer inspection, there are some very granular classification entries that are technically nested, but displayed as string text separated by a `dash (-)`.
 
+![Artworks in each Classification](artworks_table.png)
 
 
 ### Diversity Across Time
