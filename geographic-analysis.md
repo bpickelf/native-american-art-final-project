@@ -58,16 +58,16 @@ print(df.describe().round(2).to_markdown())
 
 (`to_markdown()` needs the `tabulate` package: `conda install tabulate`.)
 
-### By State
+### By State and Territory
 
 Upon close observation, I noticed the `state` field is being used to hold US state information and Canadian Territories. It also used extraneous characters such as **ampersands (&), commas (,), periods (.), question marks (?)**. It also contained qualifying words like **'and', 'or', 'possibly', 'probably' and 'maybe'**. Since these words are likely used to convey uncertainty or varying levels of confirmation, they are not included in the dataset below.
 
 
 <img src="state_wordcloud.png" alt="wordcloud of states with the most works listed in the geogrpahy field  called 'state'" width="500">
 
-![Bar chart of States and Territory](average-senate-polling-late-october-nov.png)
-**Note:** Entries containing these words and characters listed above have been removed from the dataset.
+![Bar chart of States and Territories with Two or More Artworks](state_bargraph.png)
 
+**Note:** Entries containing these words and characters listed above have been removed from the dataset.
 
 ---
 
