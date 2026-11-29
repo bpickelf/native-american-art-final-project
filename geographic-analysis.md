@@ -45,20 +45,6 @@ Difference (File 3 - File 2): -114
 Absolute difference: 114
 ````
 
-*Average US Senate polling by state, late October to November 2.*
-
-The text in the square brackets is the **alt text**.
-
-Markdown images always fill the width of the page. To choose a size, use an HTML `<img>` tag instead. This works on GitHub.com and on the published site:
-
-```html
-<img src="women-artworks.png" alt="Bar chart of artists with the most works with 'women' in the title" width="500">
-```
-
-<img src="women-artworks.png" alt="Bar chart of artists with the most works with 'women' in the title. Edgar Degas has the most, with 14." width="500">
-
-*Artists with the most works with "women" in the title.*
-
 ### Cleaning Geography Metadata
 
 ### By Country
@@ -100,11 +86,11 @@ Upon close observation, I noticed the `state` field is being used to hold US sta
 
 <img src="state_wordcloud.png" alt="Wordcloud of states and territories with the most works listed in the geography field called 'state'." style="width: 100%; height: auto;">
 
-![Bar chart of States and Territories with Two or More Artworks](state_bargraph.png)
+![Bar chart of States and Territories with Two or More Artworks](native-american-artworks-by-us-state-or.png)
 
 **Note:** Entries that likely reference the same place, but are entered differently were treated as separate categories. For example, 'New York' and 'New York State'.
 
-<img  src="geographic-distribution-of-native-americ.png" alt="Map of artworks with US states listed in the 'state' field." width="100%" height="500" style="border:none;" allowfullscreen></iframe>
+<img  src="geographic-distribution-of-native-americ.png" alt="Map of artworks with US states listed in the 'state' field." width="100%" height="500" style="border:none;" allowfullscreen >
 
 **Note:** Entries containing these words and characters listed above have been removed from the dataset.
 
