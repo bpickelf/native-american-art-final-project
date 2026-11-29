@@ -4,27 +4,17 @@
 
 ### Curatorial Departments
 
-Native American artworks at the Met span a large diversity of geographic locations, time periods, mediums, tribes, and individuals. The Native American holdings are spread across the museum into different curatorial departments, and do not stand alone in one area. They can be found in the Michael C. Rockefeller Wing, 
+Native American artworks at the Met span a large diversity of geographic locations, time periods, mediums, tribes, and individuals. The Native American holdings are spread across the museum into different curatorial departments, and do not stand alone in one area. They can be found in eight different curatorial areas:
 
 ```markdown
-![Bar chart of average US Senate polling by state](average-senate-polling-late-october-nov.png)
+![Artworks in each Met Curatorial Department](native-american-artworks-by-met-curatorial.png)
 ```
 
-![Bar chart of average US Senate polling by state, split into Democrat, other/undecided, and Republican voter intention](average-senate-polling-late-october-nov.png)
+![Artworks in each Met Curatorial Department](native-american-artworks-by-met-curatorial.png)
 
-*Average US Senate polling by state, late October to November 2.*
+*Artworks in each Curatorial Department at the Met, as of November 2026.*
 
-The text in the square brackets is the **alt text**.
-
-Markdown images always fill the width of the page. To choose a size, use an HTML `<img>` tag instead. This works on GitHub.com and on the published site:
-
-```html
-<img src="women-artworks.png" alt="Bar chart of artists with the most works with 'women' in the title" width="500">
-```
-
-<img src="women-artworks.png" alt="Bar chart of artists with the most works with 'women' in the title. Edgar Degas has the most, with 14." width="500">
-
-*Artists with the most works with "women" in the title.*
+This tells us that there are many departments responsible for the stewardship of Native American collections across the museum. This organiization model will require deep collaboration across different curatorial teams in order to have a unified research and outreach mission.
 
 ### Materials
 
@@ -58,9 +48,8 @@ print(df.describe().round(2).to_markdown())
 
 (`to_markdown()` needs the `tabulate` package: `conda install tabulate`.)
 
-### Timeline
+### Diversity Across Time
 
-### Artists Featured
 
 ### Highlights of the Collection
 
