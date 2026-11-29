@@ -26,6 +26,8 @@ Markdown images always fill the width of the page. To choose a size, use an HTML
 
 *Artists with the most works with "women" in the title.*
 
+### Cleaning Geography Metadata
+
 ### By Country
 
 Markdown tables use `|` to separate columns, and a row of dashes under the header row. Add a `:` on the right side of the dashes to right-align a column, which makes numbers easier to compare:
@@ -66,6 +68,8 @@ Upon close observation, I noticed the `state` field is being used to hold US sta
 <img src="state_wordcloud.png" alt="wordcloud of states with the most works listed in the geography field called 'state'" style="width: 100%; height: auto;">
 
 ![Bar chart of States and Territories with Two or More Artworks](state_bargraph.png)
+
+<iframe src="native_american_artworks_map.html" width="100%" height="500" style="border:none;" allowfullscreen></iframe>
 
 **Note:** Entries containing these words and characters listed above have been removed from the dataset.
 
