@@ -20,4 +20,3 @@ In this project, I will use Python tools to analyze the indigenous artwork infor
 - The emphisis of this project will be placed on [federally recognized Native American tribes the United States](https://en.wikipedia.org/wiki/List_of_federally_recognized_tribes_in_the_contiguous_United_States). 
 - What tribes are represented?
 - Where did the art originate?
-- 
