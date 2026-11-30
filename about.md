@@ -24,7 +24,7 @@ The collection has a vast diversity of material and object type, resulting in ##
 
 
 ### Diversity Across Time
-```markdown
+
 |     |   objectID | accessionNumber   | title                                            | objectDate         |   objectBeginDate |   objectEndDate | medium                                                                                                                                                     | culture                         | dimensions                                                            | creditLine                                                                                               |
 |----:|-----------:|:------------------|:-------------------------------------------------|:-------------------|------------------:|----------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------|:----------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------|
 | 179 |     751541 | 2021.434.15       | Transformational figure                          | ca. 200 BCE–100 CE |              -205 |             105 | Walrus ivory                                                                                                                                               | Okvik, Native American          | 3 × 3/4 × 3/16 in. (7.6 × 1.9 × 0.5 cm)                               | The Charles and Valerie Diker Collection of Native American Art, Gift of Charles and Valerie Diker, 2021 |
@@ -38,10 +38,8 @@ The collection has a vast diversity of material and object type, resulting in ##
 | 188 |     856706 | 2023.218          | Pot                                              | 2021               |              2021 |            2021 | Clay                                                                                                                                                       | Onondaga, Native American       | 10 × 8 × 8 in. (25.4 × 20.3 × 20.3 cm)                                | Funds from various donors, 2023                                                                          |
 | 965 |     860994 | 2022.266          | Life after death                                 | 2022               |              2022 |            2022 | Beadwork on hide                                                                                                                                           | Apsáalooke (Crow)               | 41 × 14 × 3/4 in. (104.1 × 35.6 × 1.9 cm)                             | Purchase, Lila Acheson Wallace Gift, 2022
 
-```
-
 ### Highlights of the Collection
-``` markdown
+
 |     |   objectID | accessionNumber   | title                            | objectDate         |   objectBeginDate |   objectEndDate | medium                                                                                                                                                     | culture                                                   | dimensions                                                                                    | creditLine                                                                                                |
 |----:|-----------:|:------------------|:---------------------------------|:-------------------|------------------:|----------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------|:----------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------|
 | 904 |     313313 | 1979.206.1120     | Dance Mask                       | early 20th century |              1900 |            1950 | Wood, paint, feathers                                                                                                                                      | Yup'ik                                                    | H. 24 x W. 23 3/4 x D. 6 1/2 in. (61 x 60.3 x 16.5 cm)                                        | The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979                    |
@@ -63,7 +61,6 @@ The collection has a vast diversity of material and object type, resulting in ##
 |  16 |     501213 | 89.4.597          | Chegah-Skah-Hdah (dance wand)    | 19th century       |              1801 |            1900 | Wood, metal, leather                                                                                                                                       | Native American (Sioux)                                   | L. 21 in. (53.3 cm)                                                                           | The Crosby Brown Collection of Musical Instruments, 1889                                                  |
 | 212 |     501227 | 89.4.611          | Raven rattle                     | 19th century       |              1801 |            1899 | Cedar, pebbles, polychrome                                                                                                                                 | T'smsyen (Tsimshian), Native American                     | L. 12 3/16 × D. 4 1/16 × W. 4 1/8 in. (31 × 10.3 × 10.5 cm)                                   | The Crosby Brown Collection of Musical Instruments, 1889                                                  |
 
-```
 
 ---
 
