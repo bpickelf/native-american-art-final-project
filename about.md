@@ -63,26 +63,26 @@ The collection has a vast diversity of material and object type, resulting in ##
 
 #### Select Highlights
 
-![Chegah-Skah-Hdah (dance wand), 89.4.597](501213.png)
+![Chegah-Skah-Hdah (dance wand), 89.4.597](501213.jpeg)
 *Chegah-Skah-Hdah (dance wand), 89.4.597*
-![Raven rattle, 89.4.611](501227.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
-![Whistle, 89.4.2058](502625.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
-![Tsii’ Edo’ Ai (Apache fiddle), 89.4.2631a, b](502761.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
+![Raven rattle, 89.4.611](501227.jpeg)
+*Raven rattle, 89.4.611*
+![Whistle, 89.4.2058](502625.jpeg)
+*Whistle, 89.4.2058*
+![Tsii’ Edo’ Ai (Apache fiddle), 89.4.2631a, b](502761.p)
+*Tsii’ Edo’ Ai (Apache fiddle), 89.4.2631a, b*
 ![Courting flute (siyotanka), 89.4.3371](502914.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
+*Courting flute (siyotanka), 89.4.3371*
 ![Man’s coat, 2017.718.9](717554.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
+*Man’s coat, 2017.718.9*
 ![Women’s Acoma Cape or Dress, 2023.646.2](717562.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
+*Women’s Acoma Cape or Dress, 2023.646.2*
 ![Headdress frontlet, 2019.456.22](717587.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
+*Headdress frontlet, 2019.456.22*
 ![Shoulder bag (missing strap), 2019.456.3](751507.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
+*Shoulder bag (missing strap), 2019.456.3*
 ![Mask, 2017.718.3](751539.png)
-*Artworks in each Curatorial Department at the Met, as of November 2026.*
+*Mask, 2017.718.3*
 
 ---
 
