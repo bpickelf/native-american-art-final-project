@@ -61,6 +61,18 @@ The collection has a vast diversity of material and object type, resulting in ##
 |  16 |     501213 | 89.4.597          | Chegah-Skah-Hdah (dance wand)    | 19th century       |              1801 |            1900 | Wood, metal, leather                                                                                                                                       | Native American (Sioux)                                   | L. 21 in. (53.3 cm)                                                                           | The Crosby Brown Collection of Musical Instruments, 1889                                                  |
 | 212 |     501227 | 89.4.611          | Raven rattle                     | 19th century       |              1801 |            1899 | Cedar, pebbles, polychrome                                                                                                                                 | T'smsyen (Tsimshian), Native American                     | L. 12 3/16 × D. 4 1/16 × W. 4 1/8 in. (31 × 10.3 × 10.5 cm)                                   | The Crosby Brown Collection of Musical Instruments, 1889                                                  |
 
+#### Select Highlights
+
+![Chegah-Skah-Hdah (dance wand), 89.4.597](501213.png)
+![Raven rattle, 89.4.611](501227.png)
+![Whistle, 89.4.2058](502625.png)
+![Tsii’ Edo’ Ai (Apache fiddle), 89.4.2631a, b](502761.png)
+![Artworks in each Met Curatorial Department](502914.png)
+![Artworks in each Met Curatorial Department](717554.png)
+![Artworks in each Met Curatorial Department](717562.png)
+![Artworks in each Met Curatorial Department](717587.png)
+![Artworks in each Met Curatorial Department](751507.png)
+![Artworks in each Met Curatorial Department](751539.png)
 
 ---
 
