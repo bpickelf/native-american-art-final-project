@@ -69,19 +69,19 @@ The collection has a vast diversity of material and object type, resulting in ##
 *Raven rattle, 89.4.611*
 ![Whistle, 89.4.2058](502625.jpeg)
 *Whistle, 89.4.2058*
-![Tsii’ Edo’ Ai (Apache fiddle), 89.4.2631a, b](502761.p)
+![Tsii’ Edo’ Ai (Apache fiddle), 89.4.2631a, b](502761.jpeg)
 *Tsii’ Edo’ Ai (Apache fiddle), 89.4.2631a, b*
-![Courting flute (siyotanka), 89.4.3371](502914.png)
+![Courting flute (siyotanka), 89.4.3371](502914.jpeg)
 *Courting flute (siyotanka), 89.4.3371*
-![Man’s coat, 2017.718.9](717554.png)
+![Man’s coat, 2017.718.9](717554.jpeg)
 *Man’s coat, 2017.718.9*
-![Women’s Acoma Cape or Dress, 2023.646.2](717562.png)
+![Women’s Acoma Cape or Dress, 2023.646.2](717562.jpeg)
 *Women’s Acoma Cape or Dress, 2023.646.2*
-![Headdress frontlet, 2019.456.22](717587.png)
+![Headdress frontlet, 2019.456.22](717587.jpeg)
 *Headdress frontlet, 2019.456.22*
-![Shoulder bag (missing strap), 2019.456.3](751507.png)
+![Shoulder bag (missing strap), 2019.456.3](751507.jpeg)
 *Shoulder bag (missing strap), 2019.456.3*
-![Mask, 2017.718.3](751539.png)
+![Mask, 2017.718.3](751539.jpeg)
 *Mask, 2017.718.3*
 
 ---
