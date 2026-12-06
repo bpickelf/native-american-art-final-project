@@ -25,7 +25,7 @@ The collection has a vast diversity of material and object type, resulting in ##
 
 ### Diversity Across Time
 
-The collection spans across approximately 2222 years in time, making the representation of 
+The collection spans across approximately 2222 years in time, spanning both antiquity and contemporary art. below are the five oldest and five newest artworks in the Native American Art collection.
 
 |     |   objectID | accessionNumber   | title                                            | artistDisplayName            | artistNationality   | objectDate         |   objectBeginDate | medium                                                                                                                                                     | culture                         | dimensions                                                            | creditLine                                                                                               |
 |----:|-----------:|:------------------|:-------------------------------------------------|:-----------------------------|:--------------------|:-------------------|------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------|:----------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------|
@@ -41,6 +41,8 @@ The collection spans across approximately 2222 years in time, making the represe
 | 965 |     860994 | 2022.266          | Life after death                                 | Elias Not Afraid             | nan                 | 2022               |              2022 | Beadwork on hide                                                                                                                                           | Apsáalooke (Crow)               | 41 × 14 × 3/4 in. (104.1 × 35.6 × 1.9 cm)                             | Purchase, Lila Acheson Wallace Gift, 2022                                                                |
 
 #### Select Highlights
+
+Below are the artworks noted by the Met as highlights worth noting within the collection:
 
 ![Chegah-Skah-Hdah (dance wand), 89.4.597](501213.jpeg)
 *Chegah-Skah-Hdah (dance wand), 89.4.597*
