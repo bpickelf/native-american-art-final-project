@@ -8,7 +8,7 @@ Once I created my dataset of Native American Artwork based on the list of federa
 
 I wanted to find out how many artworks had geographic information and to what degree. Artworks that do not have geographic information are not necessarily incomplete or unusable, but it makes me wonder if it is empty because it is simply unknown or neglected. We can't really answer that from the dataset.
 
-Below is how I cleaned the dataset to get a new dataset with mappable geographic metadata. First I filtered for rows that have anything in the state field. Then, I filtred a secodn time to get rid of foreign characters that indicate  :
+Below is how I cleaned the dataset to get a new dataset with mappable geographic metadata. First I filtered for rows that have anything in the state field. Then, I filtred a secodn time to get rid of foreign characters:
 
 ```python
 # calculating the difference between objects with and without geography data
@@ -53,7 +53,11 @@ Absolute difference: 114
 
 ### By Country
 
-{ADD HERE}
+Even though I am coosing to focus in on the United States for my project, the dataset captured other countries as well:
+
+![Pie chart of Artworks by Country](native-american-artworks-by-country.png)
+
+**Note:** There are entries that likely reference the same place, but are entered differently were treated as separate categories. For example, 'United States or Canada' and 'Canada or United States'.
 
 ### By State and Territory
 
@@ -64,7 +68,7 @@ Upon close observation, I noticed the `state` field is being used to hold US sta
 
 ![Bar chart of States and Territories with Two or More Artworks](native-american-artworks-by-us-state-or.png)
 
-**Note:** Entries that likely reference the same place, but are entered differently were treated as separate categories. For example, 'New York' and 'New York State'.
+**Note:** There are entries that likely reference the same place, but are entered differently were treated as separate categories. For example, 'New York' and 'New York State'.
 
 <img  src="geographic-distribution-of-native-americ.png" alt="Map of artworks with US states listed in the 'state' field." width="100%" height="500" style="border:none;" allowfullscreen >
 
