@@ -97,7 +97,7 @@ Three pieces make this work:
 2. Link to it from any page. Replace `YOUR-NOTEBOOK.ipynb` with your file's name:
 
    ```markdown
-   [Open my notebook](notebook/notebooks/index.html?path=YOUR-NOTEBOOK.ipynb)
+   [Open my notebook](notebook/analysis_2.ipynb)
    ```
 
    To embed it in a page instead, paste this HTML into your Markdown file:
