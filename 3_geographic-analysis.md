@@ -59,6 +59,8 @@ Even though I am coosing to focus in on the United States for my project, the da
 
 **Note:** There are entries that likely reference the same place, but are entered differently were treated as separate categories. For example, 'United States or Canada' and 'Canada or United States'.
 
+The majority of the dataset represents the United States and Canada. Combined, these countries are linked to `92.5%` of the dataset.
+
 ### By State and Territory
 
 Upon close observation, I noticed the `state` field is being used to hold US state information and Canadian Territories. It also used extraneous characters such as **ampersands (&), commas (,), periods (.), question marks (?)**. It also contained qualifying words like **'and', 'or', 'possibly', 'probably' and 'maybe'**. Since these words are likely used to convey uncertainty or varying levels of confirmation, they are not included in the dataset below.
