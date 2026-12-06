@@ -2,53 +2,6 @@
 
 [← Back to home](README.md)
 
-## Showing Code with Markdown
-
-To show code on a page, put it between two lines of three backticks. Add the language name after the first set of backticks to turn on syntax highlighting:
-
-````markdown
-```python
-print("hello world")
-```
-````
-
-Here's a full example:
-
-```python
-# another example, for generating angry text from normal text
-
-def angry(text):
-    text = text.upper() # makes text uppercase
-    exclamations = "!"*len(text)
-    return text + exclamations
-
-print(angry("hello world"))
-```
-
-This is static: visitors can read and copy the code, but can't run it. It looks the same on GitHub.com and on the published site.
-
-## Running a Code Snippet in the Page (Pyodide)
-
-Here's the same code as a snippet that runs in the browser with [Pyodide](https://pyodide.org/). Click **Run**, then try editing the code and running it again:
-
-<div class="pyodide-snippet">
-<textarea rows="9" spellcheck="false" style="width: 100%; font-family: monospace;">
-# another example, for generating angry text from normal text
-
-def angry(text):
-    text = text.upper() # makes text uppercase
-    exclamations = "!"*len(text)
-    return text + exclamations
-
-print(angry("hello world"))
-</textarea>
-<button>Run</button>
-<pre></pre>
-</div>
-<script src="assets/pyodide-snippet.js"></script>
-
-*(The runnable snippet only works on the published site. On GitHub.com you'll just see the code.)*
-
 ### How to Add Your Own
 
 Paste this HTML into any Markdown page and replace the code inside the `<textarea>`:
@@ -75,11 +28,11 @@ print("your code here")
 
 This site includes [JupyterLite](https://jupyterlite.readthedocs.io/), a version of Jupyter that runs entirely in the web browser. Visitors can open, edit, and run your notebook without installing Python, Anaconda, or Jupyter. The Python code runs on *their* computer, inside the browser, using [Pyodide](https://pyodide.org/) (Python compiled to WebAssembly).
 
-**[Open the example notebook →](notebook/notebooks/index.html?path=week10.ipynb)**
+**[Open the example notebook →](notebook/analysis_2.ipynb)**
 
 Or try it right here, as an iFrame embedded in this page:
 
-<iframe src="notebook/notebooks/index.html?path=week10.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
+<iframe src="notebook/analysis_2.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
 
 *(The embedded notebook only appears on the published site, not when viewing this file on GitHub.com.)*
 
