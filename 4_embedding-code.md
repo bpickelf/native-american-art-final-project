@@ -28,7 +28,7 @@ print("your code here")
 
 This site includes [JupyterLite](https://jupyterlite.readthedocs.io/), a version of Jupyter that runs entirely in the web browser. Visitors can open, edit, and run your notebook without installing Python, Anaconda, or Jupyter. The Python code runs on *their* computer, inside the browser, using [Pyodide](https://pyodide.org/) (Python compiled to WebAssembly).
 
-**[Open the example notebook →](notebook/analysis_2.ipynb)**
+**[Open the example notebook →](notebook/notebooks/index.html?path=analysis_2.ipynb)**
 
 Or try it right here, as an iFrame embedded in this page:
 
