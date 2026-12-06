@@ -4,11 +4,11 @@
 
 ### With and Without Geographic Information
 
-Once I created my dataset of Native American Artwork based on the list of federally recognized tribe in the United States, I needed to filter through the dataset for usable geographic metadata. There are a number of reasons why artworks may or may not have fully catalogued geographic information or information that is hard to parse, especially since many of these cultures have existed before modern geographic nameplaces existed or were migratory cultures to begin with. 
+Once I created my dataset of Native American Artwork based on the list of federally recognized tribe in the United States, I needed to filter through the dataset for usable geographic metadata down to the state level. There are a number of reasons why artworks may or may not have fully catalogued geographic information or information that is hard to parse, especially since many of these cultures have existed before modern geographic nameplaces existed or were migratory cultures to begin with. 
 
 I wanted to find out how many artworks had geographic information and to what degree. Artworks that do not have geographic information are not necessarily incomplete or unusable, but it makes me wonder if it is empty because it is simply unknown or neglected. We can't really answer that from the dataset.
 
-:
+Below is how I cleaned the dataset to get a new dataset with mappable geographic metadata. First I filtered for rows that have anything in the state field. Then, I filtred a secodn time to get rid of foreign characters that indicate  :
 
 ```python
 # calculating the difference between objects with and without geography data
