@@ -76,7 +76,14 @@ Upon close observation, I noticed the `state` field is being used to hold US sta
 
 **Note:** Entries containing these words and characters listed above have been removed from the dataset.
 
+### A Case Study of Sioux Artwork
 
+
+<img  src="geographic-distribution-of-sioux-artwork.png" alt="The first map I made of Sioux Artwork to focus in on distribution" width="100%" height="500" style="border:none;" allowfullscreen >
+
+
+
+<img  src="geographic-distribution-of-sioux-artwork 2.png" alt="The second map I made of Sious Artwork to " width="100%" height="500" style="border:none;" allowfullscreen >
 
 ---
 
