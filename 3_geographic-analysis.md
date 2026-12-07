@@ -78,12 +78,13 @@ Upon close observation, I noticed the `state` field is being used to hold US sta
 
 ### A Case Study of Sioux Artwork
 
+I wanted to take a closer look at just the Sioux tribes to see if I could find more detail.
 
 <img  src="geographic-distribution-of-sioux-artwork.png" alt="The first map I made of Sioux Artwork to focus in on distribution" width="100%" height="500" style="border:none;" allowfullscreen >
 
 
 
-<img  src="geographic-distribution-of-sioux-artwork 2.png" alt="The second map I made of Sious Artwork to " width="100%" height="500" style="border:none;" allowfullscreen >
+<img  src="geographic-distribution-of-sioux-artwork 2.png" alt="The second map I made of Sious Artwork to display the different Sioux tribes separately." width="100%" height="500" style="border:none;" allowfullscreen >
 
 ---
 
