@@ -32,7 +32,7 @@ This site includes [JupyterLite](https://jupyterlite.readthedocs.io/), a version
 
 Or try it right here, as an iFrame embedded in this page:
 
-<iframe src="notebook/analysis_2.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
+<iframe src=""notebook/notebooks/index.html?path=analysis_2.ipynb"" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
 
 *(The embedded notebook only appears on the published site, not when viewing this file on GitHub.com.)*
 
