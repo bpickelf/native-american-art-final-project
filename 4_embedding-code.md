@@ -2,9 +2,6 @@
 
 [← Back to home](README.md)
 
-## Running a Whole Notebook in the Browser (JupyterLite)
-
-
 ### My Analysis Notebook
 
 Below is the notebook with the Python code I used to find the results noted in the other pages:
