@@ -17,4 +17,4 @@ This project shows that there is a significant amount of artwork with unknown or
 
 ---
 
-Previous: [← Geographic Analysis](geographic-analysis.md)
+Previous: [← Geographic Analysis](3_geographic-analysis.md)
