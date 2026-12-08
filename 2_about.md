@@ -67,4 +67,4 @@ Below are the artworks noted by the Met as highlights worth noting within the co
 
 ---
 
-Next: [Geogrpahic Analysis →](geographic-analysis.md)
+Next: [Geogrpahic Analysis →](3_geographic-analysis.md)
