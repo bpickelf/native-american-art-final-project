@@ -6,10 +6,7 @@
 
 Below is the notebook with the Python code I used to find the results noted in the other pages:
 
-   ```html
-   <iframe src="notebook/notebooks/index.html?path=YOUR-NOTEBOOK.ipynb" width="100%" height="600"></iframe>
-   ```
-
+<iframe src="notebook/notebooks/index.html?path=analysis_2.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
 
 ### Conclusion
 
